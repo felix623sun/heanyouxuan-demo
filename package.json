@@ -1,0 +1,9 @@
+{
+  "name": "heanyouxuan-demo",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/build.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  }
+}
